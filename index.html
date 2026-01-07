@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="shortcut icon" href="favicon.png" type="image/x-icon" />
+
+        <title>Amec | Interface Engineer</title>
+
+        <link rel="stylesheet" href="customCursor.min.css" />
+        <style>
+            /* OpenProps */
+            @import "https://unpkg.com/open-props";
+            @import "https://unpkg.com/open-props/normalize.min.css";
+            @import "https://unpkg.com/open-props/buttons.min.css";
+
+            /* Brand fonts from Google Fonts  */
+            @import url("https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;900&display=swap");
+            @import url("https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap");
+
+            /* Base Brand Styles */
+            :root {
+                /* Colors */
+                --surface1-dark: #131112;
+                --surface2-dark: #242022;
+                --text1-dark: #fcfcfc;
+                --text2-dark: #a8a8a8;
+                --brand-accent: #ffc359;
+
+                /* Animations */
+                --animation-transition:
+                    opacity 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+                    transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+                /* Fonts */
+                --font-sans: system-ui, -apple-system, Helvetica, sans-serif;
+                --font-brand:
+                    "Funnel Display", system-ui, -apple-system, sans-serif;
+            }
+
+            body {
+                background-color: var(--surface2-dark);
+            }
+
+            h1,
+            h2,
+            h3,
+            h4,
+            .site-logo span {
+                font-family: var(--font-brand);
+                letter-spacing: 1px;
+            }
+
+            h1,
+            h2 {
+                font-weight: var(--font-weight-8);
+            }
+
+            h3,
+            h4 {
+                font-weight: var(--font-weight-6);
+            }
+
+            h1,
+            h2,
+            h3,
+            h4,
+            p,
+            a,
+            button,
+            nav ul a {
+                -webkit-font-smoothing: antialiased;
+                -moz-osx-font-smoothing: grayscale;
+            }
+
+            a {
+                color: var(--brand-accent);
+                text-decoration: underline;
+                text-decoration-thickness: 1px;
+                text-underline-offset: 3px;
+            }
+
+            a:hover,
+            a:focus,
+            a:active,
+            a:visited {
+                color: var(--brand-accent);
+                opacity: 0.85;
+            }
+
+            .site-logo span {
+                font-weight: var(--font-weight-7);
+            }
+        </style>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body class="has-floating-nav has-custom-cursor">
+        <!-- Custom cursor -->
+        <div id="custom-cursor"></div>
+
+        <!-- Navigation -->
+        <nav>
+            <div class="site-logo"><a href="#">amecv</a></div>
+            <ul class="desktop-menu">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <!-- <li><a href="https://blog.amecv.co" class="has-icon">Blog<img src="images/arrow-up-right.svg" alt="" -->
+                <!-- srcset="images/arrow-up-right.svg"></a></li> -->
+            </ul>
+            <div class="mobile-menu mobile-only">
+                <input type="checkbox" id="menu-toggle" name="menu-toggle" />
+                <label for="menu-toggle"> menu </label>
+                <ul>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <!-- <li><a href="https://blog.amecv.co" class="has-icon">Blog<img src="images/arrow-up-right.svg" alt="" -->
+                    <!-- srcset="images/arrow-up-right.svg"></a></li> -->
+                </ul>
+            </div>
+        </nav>
+        <main>
+            <h1 class="sr-only">Home Page</h1>
+            <div id="hero-bg"></div>
+            <section class="hero container">
+                <div class="hero__content">
+                    <h2>
+                        Hi! I&rsquo;m Amec, I Design & Build
+                        <span>awesome</span> Web Experiences
+                    </h2>
+                    <div class="hero-graphic-wrap">
+                        <img
+                            id="hero-graphic"
+                            src="images/hero-graphic.svg"
+                            alt=""
+                            srcset="images/hero-graphic.svg"
+                        />
+                    </div>
+                </div>
+            </section>
+            <a id="work"></a>
+            <section class="container">
+                <h2 class="section__title">Work</h2>
+                <div class="sub-section">
+                    <div class="sub-section__description">
+                        <h3>Recent Work</h3>
+                        <p>
+                            Most recently I helped leveling up web development
+                            for B2B SaaS Marketing at
+                            <a href="https://kalungi.com">Kalungi</a>.
+                        </p>
+                    </div>
+                    <p>
+                        <strong
+                            >Here are some products I managed and
+                            developed:</strong
+                        >
+                    </p>
+                    <div class="card-container three-columns">
+                        <a
+                            href="https://theme.kalungi.com/"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/atlas-2-theme.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>Atlas 2</h4>
+                                <p>HubSpot CMS Theme</p>
+                            </div>
+                        </a>
+                        <a
+                            href="https://theme.kalungi.com/"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/atlas-theme.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>Atlas Pro</h4>
+                                <p>HubSpot CMS Theme</p>
+                            </div>
+                        </a>
+                        <a
+                            href="https://theme.kalungi.com/scroll-linked-animation-module-demo#examples"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/scroll-linked-animation.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>
+                                    Scroll-Liked Animation<small
+                                        >HubSpot CMS Module</small
+                                    >
+                                </h4>
+                            </div>
+                        </a>
+                    </div>
+                    <br />
+                    <p><strong>Here are some websites I built:</strong></p>
+                    <div class="card-container three-columns">
+                        <a
+                            href="https://browzwear.com/"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/browzwear.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>Browzwear</h4>
+                                <p>Built on HubSpot CMS</p>
+                            </div>
+                        </a>
+                        <a
+                            href="https://oneclickcontractor.com/"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/oneclickcontractor.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>OneClick Contractor</h4>
+                                <p>Built on HubSpot CMS</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="sub-section">
+                    <div class="sub-section__description">
+                        <h3>Previous Work</h3>
+                        <p>
+                            Some years ago, I designed and built websites for
+                            clients in the hospitality/restaurant industry, as a
+                            lead web designer at
+                            <a href="https://getbento.com/">Bentobox</a>. Here
+                            are a few of my favorites:
+                        </p>
+                    </div>
+                    <div class="card-container three-columns">
+                        <a
+                            href="https://web.archive.org/web/20221005031905/https://www.superfrancbybutler.com/"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/superfranc.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>Super Franc</h4>
+                            </div>
+                        </a>
+                        <a
+                            href="https://web.archive.org/web/20221029190653/https://www.pizzabrunofl.com/"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/pizzabruno.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>Pizza Bruno</h4>
+                            </div>
+                        </a>
+                        <a
+                            href="https://web.archive.org/web/20221128002552/https://www.therallybar.com/"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/therallybar.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>The Rally Bar</h4>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="sub-section">
+                    <div class="sub-section__description">
+                        <h3>Side Projects</h3>
+                    </div>
+                    <div class="card-container three-columns">
+                        <a href="#" target="_blank" class="card">
+                            <div>
+                                <img
+                                    src="images/entries-teaser.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>
+                                    Entries (Beta)<small>Launching soon!</small>
+                                </h4>
+                                <p>Notes & Bookmarks in Markdown.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="sub-section">
+                    <div class="sub-section__description">
+                        <h3>Other fun stuff</h3>
+                        <p>UI/UX Experiments:</p>
+                    </div>
+                    <div class="card-container three-columns">
+                        <a
+                            href="https://codepen.io/amecv/pen/JjLQjKO"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="https://media.giphy.com/media/9qPw6B0HAnyUl4Bfbq/giphy.gif"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>Custom Cursor in JS</h4>
+                            </div>
+                        </a>
+                        <a
+                            href="https://codepen.io/amecv/pen/NWMYEpB"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/notes-app.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>Notes App UI</h4>
+                            </div>
+                        </a>
+                        <a
+                            href="https://codepen.io/amecv/pen/JjvXLXp"
+                            target="_blank"
+                            class="card"
+                        >
+                            <div>
+                                <img
+                                    src="images/timer.webp"
+                                    alt="screenshot of a website"
+                                />
+                                <h4>Pomodoro Timer</h4>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <a id="about"></a>
+            <section class="container">
+                <h2 class="section__title">About</h2>
+                <div class="bio-section">
+                    <img
+                        src="images/P1060068.webp"
+                        alt="portait of a man: Amec Velasquez"
+                    />
+                    <div>
+                        <h3>Amec Velasquez</h3>
+                        <p><em>Web Interface Engineer</em></p>
+                        <p>
+                            For almost 10 years, I've helped launch
+                            <em>hundreds of websites</em> that deliver business
+                            results and showcase each customer's unique brand.
+                        </p>
+                        <p>
+                            I aim to create
+                            <em>unique, performant web experiences</em>
+                            featuring the latest web technologies and
+                            <em>meticulous attention to detail.</em>
+                        </p>
+                        <p></p>
+                        <p>
+                            I like to make time to experiment and try out the
+                            latest tools, trends, and technologies in
+                            development and design.
+                        </p>
+                        <p>
+                            You can see some of the stuff I'm tinkering with on
+                            <a href="https://codepen.io/amecv">Codepen</a> and
+                            <a href="https://github.com/amecv">GitHub</a>.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <a id="contact"></a>
+            <section class="container">
+                <h2 class="section__title">Contact</h2>
+                <h3>Want to talk web?</h3>
+                <h4>
+                    reach out on
+                    <a href="https://www.linkedin.com/in/amecv/">LinkedIn</a>,
+                    <a href="https://www.threads.com/@amecv">Threads</a>, or
+                    <a href="https://x.com/amecweb">Twitter</a>
+                </h4>
+            </section>
+        </main>
+        <footer>
+            <div>
+                <!-- <p class="dim">✨ ABC - <em>Always Be Coding.</em></p> -->
+            </div>
+            <div>
+                <p style="text-align: center; margin-inline: auto">
+                    &copy; 2026, Amec V.
+                </p>
+            </div>
+            <div></div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/EasePack.min.js"></script>
+        <script src="customCursor.min.js"></script>
+        <script src="scripts.js"></script>
+    </body>
+</html>
